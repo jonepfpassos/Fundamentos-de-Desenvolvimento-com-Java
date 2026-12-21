@@ -4,37 +4,36 @@ import java.util.Scanner;
 
 public class MediaAluno {
 	public static void main(String[] args){
+
 		Scanner sc = new Scanner(System.in);
-		
-		System.out.print("Digite a nota do TP1: ");
-		double notaTP1 = sc.nextDouble();
+
+        Aluno aluno = new Aluno();
+
+        System.out.print("Informe seu nome: ");
+        aluno.nome = sc.nextLine();
+
+        System.out.print("Digite a nota do TP1: ");
+		aluno.notaTP1 = sc.nextDouble();
 		
 		System.out.print("Digite a nota do TP2: ");
-		double notaTP2 = sc.nextDouble();
+		aluno.notaTP2 = sc.nextDouble();
 		
 		System.out.print("Digite a nota do TP3: ");
-		double notaTP3 = sc.nextDouble();
+		aluno.notaTP3 = sc.nextDouble();
 		
-		String situacao = null;
+		aluno.media = (aluno.notaTP1 + aluno.notaTP2 + aluno.notaTP3) / 3;
 		
-		double media = (notaTP1 + notaTP2 + notaTP3) / 3;
-		
-		if (media >= 7) {
-		situacao = "Aprovado";
-		} else if (media >= 5) {
-		situacao = "Recuperação";
+		if (aluno.media >= 7) {
+		    aluno.situacao = "Aprovado";
+		} else if (aluno.media >= 5) {
+		    aluno.situacao = "Recuperação";
 		} else {
-		situacao = "Reprovado";
+		    aluno.situacao = "Reprovado";
 		}
 
-        String nome = "Jone";
+        aluno.imprimir();
 
-        System.out.printf("A média do %s é igual a %.2f\n", nome, media);
-        System.out.printf("O aluno %s está %s\n", nome, situacao);
+        sc.close();
 
-        //texto = %s; inteiro = %d; real = %f
-		
-		
-		sc.close();
-	}
+    }
 }

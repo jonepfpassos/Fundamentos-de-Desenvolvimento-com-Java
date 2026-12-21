@@ -5,8 +5,7 @@ import java.util.Scanner;
 public class PrimeiroScanner {
 	public static void main(String[] args){
 
-		Scanner sc = new Scanner(System.in); //new instancia um objeto
-		
+		Scanner sc = new Scanner(System.in);
 		String nome = null;
 		boolean nomeVazio = false;
 
@@ -22,7 +21,9 @@ public class PrimeiroScanner {
 			
 		} while (nomeVazio);
 
-		System.out.println("Maravilha!!! Bom te receber, " + nome + "!");
+        int idade = 0;
+
+        new Aluno().imprimir(nome);
 
 		sc.close();
 	}

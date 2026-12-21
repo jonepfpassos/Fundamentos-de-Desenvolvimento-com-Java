@@ -6,26 +6,7 @@ import java.util.Scanner;
 public class Esquecidos {
 
     public static void main(String[] args) {
-
-
-
-        Random random = new Random();
-
-        int numero = random.nextInt();
-
-        System.out.print("Digite um número entre 1 e 100:");
-        int tentativa = 
-
-        System.out.printf("Número sorteado entre %d e %d = %d\n", VALOR_MINIMO, VALOR_MAXIMO, numero);
-
         Scanner in = new Scanner(System.in);
-
-        /*System.out.print("Informe seu nome: \n");
-        String nome = in.nextLine();
-        while(nome.isBlank()) {
-            System.out.print("Informe seu nome: \n");
-            nome = in.nextLine();
-        }*/
 
         String nome;
         do {
