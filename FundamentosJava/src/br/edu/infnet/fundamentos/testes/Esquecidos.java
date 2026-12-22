@@ -1,6 +1,5 @@
-package br.edu.infnet.fundamentos;
+package br.edu.infnet.fundamentos.testes;
 
-import java.util.Random;
 import java.util.Scanner;
 
 public class Esquecidos {

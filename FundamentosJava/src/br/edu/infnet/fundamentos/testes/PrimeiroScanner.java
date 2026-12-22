@@ -1,4 +1,6 @@
-package br.edu.infnet.fundamentos;
+package br.edu.infnet.fundamentos.testes;
+
+import br.edu.infnet.fundamentos.model.Aluno;
 
 import java.util.Scanner;
 

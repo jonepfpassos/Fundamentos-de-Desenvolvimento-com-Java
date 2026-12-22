@@ -1,4 +1,4 @@
-package br.edu.infnet.fundamentos;
+package br.edu.infnet.fundamentos.model;
 
 public class Profissional {
     String nome;
